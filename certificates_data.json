@@ -169,6 +169,13 @@
       "organization": "GOOGLE",
       "title": "Google AI for App Deployment",
       "category": "BIG TECH BADGES"
+    },
+    {
+      "image": "./images-certificates/claude-academy-claude-code-in-action.jpg",
+      "link": "https://academy.claude.com/verify/f8d1bd947ae7177725549e7371244695",
+      "organization": "ANTHROPIC",
+      "title": "Claude Code in Action",
+      "category": "BIG TECH BADGES"
     }
   ],
   "PROGRAMMING AND CORE COMPUTER SCIENCE": [
